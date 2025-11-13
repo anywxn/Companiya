@@ -1,0 +1,1 @@
+![Image alt](https://github.com/anywxn/Companiya/raw/main/Slide.png)
